@@ -1,0 +1,193 @@
+{
+  "id": "community.filmin.colecciones",
+  "version": "1.0.202612072049",
+  "name": "Filmin · Colecciones",
+  "description": "Colecciones y listas exportadas de Filmin (catálogos estáticos).",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "filmin-col-563061-las-peliculas-que-cambiaron-el-cine-segun-cahiers-du-cinema",
+      "name": "Las películas que cambiaron el cine según Cahiers du Cinéma"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-462083-historias-nordicas",
+      "name": "Historias Nórdicas · Películas"
+    },
+    {
+      "type": "series",
+      "id": "filmin-col-462083-historias-nordicas",
+      "name": "Historias Nórdicas · Series"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-384962-obras-maestras",
+      "name": "Obras Maestras · Películas"
+    },
+    {
+      "type": "series",
+      "id": "filmin-col-384962-obras-maestras",
+      "name": "Obras Maestras · Series"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-434670-grandes-revelaciones-del-cine-espanol",
+      "name": "Grandes revelaciones del cine español"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-108149-el-debut-de-grandes-directores",
+      "name": "El debut de grandes directores"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-527521-las-mejores-peliculas-del-s-xxi",
+      "name": "Las mejores películas del s.XXI"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-530646-grandes-revelaciones-del-cine-europeo",
+      "name": "Grandes revelaciones del cine europeo"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-376291-las-favoritas-de-paul-thomas-anderson",
+      "name": "Las favoritas de Paul Thomas Anderson"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-548016-peliculas-de-paises-que-no-te-esperas",
+      "name": "Películas de países que no te esperas"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-546393-peliculas-imprescindibles-sobre-iran",
+      "name": "Películas imprescindibles sobre Irán"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-6550-osos-de-oro",
+      "name": "Osos de Oro"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-487602-candidatas-al-oscar-internacional",
+      "name": "Candidatas al Óscar Internacional"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-522748-bella-italia",
+      "name": "Bella Italia"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-424060-las-mas-desconocidas-de-grandes-directores",
+      "name": "Las más desconocidas de grandes directores"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-492404-cine-coreano",
+      "name": "Cine coreano"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-70533-rohmerianas",
+      "name": "Rohmerianas"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-440819-clasicos-imprescindibles-del-cine-japones",
+      "name": "Clásicos imprescindibles del cine japonés "
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-390362-lynchianas",
+      "name": "Lynchianas"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-507843-las-mejores-peliculas-britanicas-de-la-historia",
+      "name": "Las mejores películas británicas de la historia"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-436083-la-ultima-pelicula-de-grandes-directores",
+      "name": "La última película de grandes directores"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-491025-afrika",
+      "name": "Afrika"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-464621-carta-de-amor-al-cine-argentino",
+      "name": "Carta de amor al cine argentino"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-536103-las-10-mejores-peliculas-chinas-del-s-xxi",
+      "name": "Las 10 mejores películas chinas del S.XXI"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-517892-desde-portugal-con-amor",
+      "name": "Desde Portugal con amor"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-415911-las-mejores-peliculas-de-la-historia-segun-sight-sound",
+      "name": "Las mejores películas de la historia según Sight & Sound"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-533132-grandes-joyas-del-cine-frances-que-quiza-no-conoces",
+      "name": "Grandes joyas del cine francés que quizá no conoces · Películas"
+    },
+    {
+      "type": "series",
+      "id": "filmin-col-533132-grandes-joyas-del-cine-frances-que-quiza-no-conoces",
+      "name": "Grandes joyas del cine francés que quizá no conoces · Series"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-533279-las-favoritas-de-chantal-akerman",
+      "name": "Las favoritas de Chantal Akerman"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-74314-las-favoritas-de-ingmar-bergman",
+      "name": "Las favoritas de Ingmar Bergman"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-75316-las-favoritas-de-michael-haneke",
+      "name": "Las favoritas de Michael Haneke · Películas"
+    },
+    {
+      "type": "series",
+      "id": "filmin-col-75316-las-favoritas-de-michael-haneke",
+      "name": "Las favoritas de Michael Haneke · Series"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-110839-las-favoritas-de-jean-luc-godard",
+      "name": "Las favoritas de Jean-Luc Godard"
+    },
+    {
+      "type": "movie",
+      "id": "filmin-col-63-las-favoritas-de-akira-kurosawa",
+      "name": "Las favoritas de Akira Kurosawa"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}
